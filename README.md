@@ -1,25 +1,27 @@
-# Survival · 플레이테스트
+# Survival · 인터넷 플레이테스트
 
-숲이 우거진 섬에서 친구와 생존 경기를 하거나, 활을 들고 1대1로 조준을 연습할 수 있습니다.
+친구와 섬에서 팀으로 생존하거나, 활을 들고 1대1로 조준을 연습하세요. 게임은 방장이 운영합니다. 별도의 VPN이나 GitHub 로그인 없이 초대 코드로 참가할 수 있습니다.
 
-## 다운로드
+## v0.2.0 다운로드
 
-[최신 플레이테스트 버전](https://github.com/hyunyoung1018/survival-releases/releases/latest)의 **Assets**에서 운영체제에 맞는 ZIP을 내려받으세요. 두 사람의 버전이 같아야 합니다.
+[릴리스 및 변경 사항](https://github.com/hyunyoung1018/survival-releases/releases/tag/v0.2.0) · [파일 체크섬](SHA256SUMS.txt)
 
-| 운영체제 | 다운로드 | 압축 해제 후 실행 |
+| 운영체제 | 게임 다운로드 | 압축 해제 후 실행 |
 |---|---|---|
-| Windows 64비트 | [Windows ZIP](https://github.com/hyunyoung1018/survival-releases/releases/latest/download/Survival-BowDuel-Windows-x64.zip) | `Survival.exe` |
-| macOS | [Mac ZIP](https://github.com/hyunyoung1018/survival-releases/releases/latest/download/Survival-BowDuel-macOS.zip) | `Survival.app` |
+| Windows 64비트 | [Windows ZIP](https://github.com/hyunyoung1018/survival-releases/releases/download/v0.2.0/Survival-Online-Windows-x64.zip) | `Survival.exe` |
+| macOS | [Mac ZIP](https://github.com/hyunyoung1018/survival-releases/releases/download/v0.2.0/Survival-Online-macOS.zip) | `Survival.app` |
 
-GitHub 계정이나 초대 없이 다운로드할 수 있습니다. 압축을 풀면 Godot를 따로 설치하지 않아도 실행할 수 있습니다.
+**두 사람 모두 v0.2.0을 사용하세요.** 이전 버전과는 접속할 수 없습니다. Godot 설치는 필요 없습니다.
 
-## 둘이서 활 연습하기
+## 친구와 플레이하기
 
-1. 서로 다른 집에서 접속한다면 먼저 [Tailscale 연결 안내](friends.md)를 따라 두 컴퓨터를 연결하세요.
-2. 방장은 연습장에서 **F4 → 2인 활 연습방 만들기**를 누르고 친구에게 방 주소를 알려 주세요. Mac에서는 Fn + F4를 사용할 수도 있습니다.
-3. 친구는 **F4 → 친구 방에 참가**에서 방장의 IP를 입력한 뒤 **참가**를 누르세요.
-4. 활을 든 채 마주 서면 왼쪽 마우스 버튼을 길게 눌렀다가 놓아 발사하세요. 오른쪽 클릭으로 취소할 수 있습니다.
+1. 방장은 연습장에서 **F4 → 2인 활 연습방 만들기** 또는 **생존 방 만들기**를 누르세요. Mac에서는 Fn + F4가 필요할 수 있습니다.
+2. **초대 코드 복사**를 누르고 신뢰하는 친구에게 개인 메시지로 보내세요. **닫기**를 누르면 게임으로 돌아갑니다.
+3. 친구는 **F4 → 붙여넣기 → 참가**를 누르세요. 두 컴퓨터가 먼저 직접 연결을 시도합니다. 어려운 경우 중계로 전환합니다.
+4. **F8**에서 FPS와 왕복 지연, 상태 갱신 빈도를 확인하세요. 방장이 방을 닫으면 코드가 만료됩니다.
 
-한 명이 쓰러지면 2.5초 뒤 체력이 회복되고 다음 라운드가 시작됩니다. 방장은 F4에서 시작 거리를 10m, 20m, 30m로 조절할 수 있습니다. 방장이 나가면 연결이 종료됩니다.
+![F4 인터넷 방 만들기와 참가 메뉴](online-room.png)
 
-[전체 조작법](playtest.md) · [게임 에셋 출처 및 라이선스](ASSETS.txt) · [다운로드 파일 체크섬](SHA256SUMS.txt)
+연결 조율과 중계에는 [Noray 공개 테스트 서비스](https://foxssake.github.io/netfox/latest/hosting/)를 사용합니다. 직접 연결을 시도하는 동안 상대방에게 공인 IP가 전달될 수 있습니다. 중계 경로에 따라 지연이 클 수 있습니다. 게임과 음성 데이터는 종단 간 암호화되지 않습니다.
+
+[접속과 문제 해결](friends.md) · [조작법](playtest.md) · [게임 에셋 출처 및 라이선스](ASSETS.txt)

@@ -1,2 +1,2 @@
-661cf286bcd82bb49226c0ca5a2de4b6eb0e74ef5ceb547d873b3a69669f6fa7  Survival-BowDuel-Windows-x64.zip
-9582eb44d884e9f61ae367ee1694a9fd14de7ce2b02255bc3faa773ee79c3a78  Survival-BowDuel-macOS.zip
+30b5f62bddd7ada834f1727e29da758be641f08b003698e44ada7cc5bbd44c9a  Survival-Online-Windows-x64.zip
+9e7c9b2b02829fe561664f73bcc5bdade3a29b50746dd1d38c9bc05166299264  Survival-Online-macOS.zip
