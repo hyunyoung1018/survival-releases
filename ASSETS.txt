@@ -1,0 +1,87 @@
+Adventurer model and animations from [Ultimate Modular Men](https://quaternius.com/packs/ultimatemodularcharacters.html)
+by Quaternius, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+GLB from [Ducz.CharacterCreator](https://github.com/LuanDucate/Ducz.CharacterCreator/blob/fcd215b58eec5c9ed97d0ba5f696d0e7dc085e08/public/models/Male/Adventurer.glb).
+
+## Active character
+
+`survivor.glb` uses the [MakeHuman base mesh](https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data/3dobjs),
+[adult macro targets](https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data/targets/macrodetails)
+and [MPFB game engine weights](https://github.com/makehumancommunity/mpfb2/blob/master/src/mpfb/data/rigs/standard/weights.game_engine.json).
+The mesh was fitted to the existing skeleton and the covered skin faces removed. The upper body,
+jeans, sleeve mask, hair and footwear are separate skinned meshes. The animation rig and Walk/Run
+clips are retained from the [rigged camper](https://vibeassets.io/a/zpepqtthci), listed as CC0.
+The project supplies idle, crafting, recoil and fall animation tracks.
+
+The additional meshes and wardrobe textures are from the [MakeHuman System Assets CC0 pack](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html),
+by the MakeHuman contributors including Data Collection AB, Joel Palmius and Jonas Hauquier.
+Assets used include short02, low-poly eyes, brown_eye, eyebrow005, young_caucasian_male2,
+shoes01, male_casualsuit06 and the long sleeves from male_casualsuit02.
+The fitted base outfit is always present under equipment.
+
+The first-person grip.obj is a posed hand and forearm derived from the same CC0 MakeHuman base mesh and uses the character skin texture.
+
+The in-game survivor uses additional finger bends, shirt and denim folds, and vertex shading around the jaw, eyes and neck. The idle clip includes shoulder movement and a brief glance.
+
+The first-person draw_hand.obj uses the same CC0 MakeHuman base and skin as grip.obj. The survivor's Grip and Hook blend shapes pose the fingers around the stave and string. The game positions the arms and wrists at runtime.
+# Forest textures
+
+Leaves (ash, aspen, oak, pine) and bark (birch, oak, pine) from
+[ez-tree 1.1.0](https://github.com/dgreenheck/ez-tree) by Daniel Greenheck.
+MIT notice in LICENSE.txt. The ash leaf card stands in for birch foliage.
+Original bark sources per the package include [birch](https://www.texturecan.com/details/221/),
+[pine](https://www.texturecan.com/details/588/) and [oak](https://polyhaven.com/a/bark_brown_02).
+
+1K diffuse maps from [Poly Haven](https://polyhaven.com/license), CC0
+
+- https://polyhaven.com/a/forest_ground_04
+- https://polyhaven.com/a/grass_path_2
+- https://polyhaven.com/a/rocky_terrain_02
+- https://polyhaven.com/a/sandy_gravel_02
+
+Additional CC0 maps from Poly Haven
+- [Kloofendal partly cloudy pure sky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) — 2K panorama
+- [Rock Face 03](https://polyhaven.com/a/rock_face_03) — granite.jpg
+- OpenGL normals for forest_ground_04, grass_path_2 and sandy_gravel_02 above
+
+CC0 1K glTF models from Poly Haven with original PBR maps
+- https://polyhaven.com/a/fern_02
+- https://polyhaven.com/a/grass_medium_02
+- https://polyhaven.com/a/rock_moss_set_01
+
+Additional CC0 shrub models and PBR maps for the mixed understory
+- https://polyhaven.com/a/shrub_02
+- https://polyhaven.com/a/shrub_03
+# Footfalls
+
+Unmodified Ogg recordings from [Minetest Game, default sounds](https://github.com/luanti-org/minetest_game/tree/master/mods/default/sounds).
+[Original credits](https://github.com/luanti-org/minetest_game/blob/master/mods/default/README.md#sounds).
+The recordings retain their respective licenses. Pitch and level vary during gameplay.
+
+- Mito551, default_grass_footstep.1–3, default_dirt_footstep.1–2 and default_gravel_footstep.1–4, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [AGFX](https://freesound.org/people/AGFX/packs/1253/), default_water_footstep.1–3, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- [worthahep88](https://freesound.org/people/worthahep88/sounds/319224/), default_sand_footstep.1–3, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+# Archery
+
+The effects in archery/ (draw, loose, pass and thud) were generated with Sound for this project, trimmed and level-adjusted. The game varies pitch and placement at playback. Wooden and stone impacts also use the project's existing knock and stone_hit clips.
+MIT License
+
+Copyright (c) 2024 Daniel Greenheck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

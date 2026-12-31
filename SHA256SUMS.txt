@@ -1,0 +1,2 @@
+661cf286bcd82bb49226c0ca5a2de4b6eb0e74ef5ceb547d873b3a69669f6fa7  Survival-BowDuel-Windows-x64.zip
+9582eb44d884e9f61ae367ee1694a9fd14de7ce2b02255bc3faa773ee79c3a78  Survival-BowDuel-macOS.zip
