@@ -11,7 +11,7 @@
 | Windows 64비트 | [Windows ZIP](https://github.com/hyunyoung1018/survival-releases/releases/latest/download/Survival-BowDuel-Windows-x64.zip) | `Survival.exe` |
 | macOS | [Mac ZIP](https://github.com/hyunyoung1018/survival-releases/releases/latest/download/Survival-BowDuel-macOS.zip) | `Survival.app` |
 
-GitHub에서 저장소 초대를 수락한 계정으로 로그인하세요. 게임을 실행하는 데 Godot 설치는 필요 없습니다.
+GitHub 계정이나 초대 없이 다운로드할 수 있습니다. 압축을 풀면 Godot를 따로 설치하지 않아도 실행할 수 있습니다.
 
 ## 둘이서 활 연습하기
 
