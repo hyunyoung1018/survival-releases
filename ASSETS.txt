@@ -85,3 +85,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+# Forest rain
+
+The stereo forest rain effects in weather/ were generated with Sound for this project. Each layer was filtered, level-adjusted and crossfaded into a loop. The game blends leaf patter and canopy rain according to precipitation.

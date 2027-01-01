@@ -2,18 +2,22 @@
 
 친구와 섬에서 팀으로 생존하거나, 활을 들고 1대1로 조준을 연습하세요. 게임은 방장이 운영합니다. 별도의 VPN이나 GitHub 로그인 없이 초대 코드로 참가할 수 있습니다.
 
-## v0.2.1 다운로드
+## v0.2.6 다운로드
 
-[릴리스 및 변경 사항](https://github.com/hyunyoung1018/survival-releases/releases/tag/v0.2.1) · [파일 체크섬](SHA256SUMS.txt)
+[릴리스 및 변경 사항](https://github.com/hyunyoung1018/survival-releases/releases/tag/v0.2.6) · [파일 체크섬](SHA256SUMS.txt)
 
 | 운영체제 | 게임 다운로드 | 압축 해제 후 실행 |
 |---|---|---|
-| Windows 64비트 | [Windows ZIP](https://github.com/hyunyoung1018/survival-releases/releases/download/v0.2.1/Survival-Online-Windows-x64.zip) | `Survival.exe` |
-| macOS | [Mac ZIP](https://github.com/hyunyoung1018/survival-releases/releases/download/v0.2.1/Survival-Online-macOS.zip) | `Survival.app` |
+| Windows 64비트 | [Windows ZIP](https://github.com/hyunyoung1018/survival-releases/releases/download/v0.2.6/Survival-Online-Windows-x64.zip) | `Survival.exe` |
+| macOS | [Mac ZIP](https://github.com/hyunyoung1018/survival-releases/releases/download/v0.2.6/Survival-Online-macOS.zip) | `Survival.app` |
 
-**두 사람 모두 v0.2.1을 사용하세요.** 게임을 완전히 종료하고 새 버전으로 방을 다시 여세요. Godot 설치는 필요 없습니다.
+**두 사람 모두 v0.2.6을 사용하세요.** 게임을 완전히 종료하고 새 버전으로 방을 다시 여세요. Godot 설치는 필요 없습니다.
 
-이동 키를 놓은 뒤 위치가 밀리는 문제와 발사 직후 활 당기기가 늦는 문제를 수정했습니다. Mac용 테스트 앱은 Apple 공증을 받지 않아 실행이 차단될 수 있습니다. [Mac 실행 안내](friends.md)를 참고하세요.
+생존 경기에서는 먹구름이 짙어지고 나서 비가 내립니다. 비가 오면 불꽃과 잔불이 바로 꺼집니다. **꺼진 모닥불을 보고 E**를 눌러 고기를 회수하세요.
+
+**Tab**으로 가방을 열고 물통이나 음식, 붕대를 퀵슬롯에 끌어 놓으세요. **1~8**로 손에 들고 **좌클릭**으로 사용합니다. 물통을 들고 호숫가에서 물을 보며 **E**를 한 번 누르면 3초 뒤 가득 찹니다. 그동안 움직이지 마세요.
+
+Mac용 테스트 앱은 Apple 공증을 받지 않아 실행이 차단될 수 있습니다. [Mac 실행 안내](friends.md)를 참고하세요.
 
 ## 친구와 플레이하기
 
