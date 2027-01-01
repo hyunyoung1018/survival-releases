@@ -1,2 +1,2 @@
-30b5f62bddd7ada834f1727e29da758be641f08b003698e44ada7cc5bbd44c9a  Survival-Online-Windows-x64.zip
-9e7c9b2b02829fe561664f73bcc5bdade3a29b50746dd1d38c9bc05166299264  Survival-Online-macOS.zip
+698a740b95440010facda786e8569f6ae5c2af67a4234b9fd5ef3e9dbc22157f  Survival-Online-Windows-x64.zip
+65d06bc00f4e7f497b74c06c20d2dded2fb7f5e96d4748800fe7c8ba08d25aad  Survival-Online-macOS.zip
